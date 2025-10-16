@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="SecureDataStorage.contact" Collapsed="true">
+    <Position X="0.5" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAAIAAAA=</HashCode>
+      <FileName>contact.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.adminhome" Collapsed="true">
+    <Position X="0.75" Y="1.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAA=</HashCode>
+      <FileName>adminhome.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.download" Collapsed="true">
+    <Position X="2.25" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAgAIAAAQAAAAAAAABIAAAA=</HashCode>
+      <FileName>download.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.filerequest" Collapsed="true">
+    <Position X="4" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAgABAAABAAAAAAAAAgAIAAQAAAAAAAAAAIAAAA=</HashCode>
+      <FileName>filerequest.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.fileupload" Collapsed="true">
+    <Position X="5.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAGAAAEAAAABAAAAIAAAIgAIAAKAACAAAAAAAIADAA=</HashCode>
+      <FileName>fileupload.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.forgotpassword" Collapsed="true">
+    <Position X="0.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEBAAABAAgAAAAAAAAIAAAAAAAAAgAAQIAAAA=</HashCode>
+      <FileName>forgotpassword.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.index" Collapsed="true">
+    <Position X="2.25" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAA=</HashCode>
+      <FileName>index.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.login" Collapsed="true">
+    <Position X="4" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEBAAABAAAAAAAAAoAIAAAAAAAAAAQAAIAAAA=</HashCode>
+      <FileName>login.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.managefiles" Collapsed="true">
+    <Position X="5.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAgAgABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAA=</HashCode>
+      <FileName>managefiles.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.managemyfiles" Collapsed="true">
+    <Position X="0.5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAgABAAABAAAAAAAAAgAIAAQAAAAAAAAAAIAAAA=</HashCode>
+      <FileName>managemyfiles.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.managerequest" Collapsed="true">
+    <Position X="2.25" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAgABAAABAAAAAAAAAgAIAAQAAAAAAAAAAIAAAA=</HashCode>
+      <FileName>managerequest.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.manageusers" Collapsed="true">
+    <Position X="4" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAgAgABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAA=</HashCode>
+      <FileName>manageusers.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.register" Collapsed="true">
+    <Position X="5.75" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAEAAAARAAAAAAAgAoAIAhEAAAgAAgAAQIAEAA=</HashCode>
+      <FileName>register.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="SecureDataStorage.userpage" Collapsed="true">
+    <Position X="0.5" Y="4" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIAAAA=</HashCode>
+      <FileName>userpage.aspx.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

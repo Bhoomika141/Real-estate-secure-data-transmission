@@ -1,0 +1,317 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{A6805C90-20C1-432B-B388-312CE5E736A4}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>SecureDataStorageDeployed</RootNamespace>
+    <AssemblyName>SecureDataStorageDeployed</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <UseIISExpress>false</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <Use64BitIISExpress />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="admin.jpg" />
+    <Content Include="adminhome.aspx" />
+    <Content Include="bin\SecureDataStorageDeployed.dll" />
+    <Content Include="bin\SecureDataStorageDeployed.pdb" />
+    <Content Include="css\animate.css" />
+    <Content Include="css\bootstrap.css" />
+    <Content Include="css\fancybox-buttons.css" />
+    <Content Include="css\fancybox-thumbs.css" />
+    <Content Include="css\fancybox.css" />
+    <Content Include="css\main.css" />
+    <Content Include="css\reset.css" />
+    <Content Include="download.aspx" />
+    <Content Include="Eupload\a.jpg" />
+    <Content Include="Eupload\Data\a.jpg" />
+    <Content Include="Eupload\Data\dbo.Table.sql" />
+    <Content Include="Eupload\Data\Desert.jpg" />
+    <Content Include="Eupload\Data\Jellyfish.jpg" />
+    <Content Include="Eupload\Data\Koala.jpg" />
+    <Content Include="Eupload\Data\sss.txt" />
+    <Content Include="Eupload\dbo.Table.sql" />
+    <Content Include="Eupload\sss.txt" />
+    <Content Include="filerequest.aspx" />
+    <Content Include="fileupload.aspx" />
+    <Content Include="fonts\raleway-bold.svg" />
+    <Content Include="fonts\raleway-regular.svg" />
+    <Content Include="fonts\raleway-semibold.svg" />
+    <Content Include="forgotpassword.aspx" />
+    <Content Include="FrdDownload.aspx" />
+    <Content Include="img\auth.jpg" />
+    <Content Include="img\billboard.jpg" />
+    <Content Include="img\billboard2.jpg" />
+    <Content Include="img\blog_post1.jpg" />
+    <Content Include="img\blog_post2.jpg" />
+    <Content Include="img\blog_post3.jpg" />
+    <Content Include="img\blog_post4.jpg" />
+    <Content Include="img\client1.jpg" />
+    <Content Include="img\client2.jpg" />
+    <Content Include="img\client3.jpg" />
+    <Content Include="img\fancybox\blank.gif" />
+    <Content Include="img\fancybox\fancybox_loading%402x.gif" />
+    <Content Include="img\fancybox\fancybox_loading.gif" />
+    <Content Include="img\fancybox\fancybox_overlay.png" />
+    <Content Include="img\fancybox\fancybox_sprite%402x.png" />
+    <Content Include="img\fancybox\fancybox_sprite.png" />
+    <Content Include="img\footer_logo.png" />
+    <Content Include="img\home.jpg" />
+    <Content Include="img\icon1.png" />
+    <Content Include="img\icon2.png" />
+    <Content Include="img\icon3.png" />
+    <Content Include="img\logo.png" />
+    <Content Include="img\logo_dark.png" />
+    <Content Include="img\logo_light.png" />
+    <Content Include="img\play_btn.png" />
+    <Content Include="img\quotes.png" />
+    <Content Include="img\shadow.png" />
+    <Content Include="img\testimonial_triangle.png" />
+    <Content Include="img\video.jpg" />
+    <Content Include="img\video_logo.png" />
+    <Content Include="index.aspx" />
+    <Content Include="js\bootstrap.js" />
+    <Content Include="js\fancybox-buttons.js" />
+    <Content Include="js\fancybox-media.js" />
+    <Content Include="js\fancybox-thumbs.js" />
+    <Content Include="js\fancybox.js" />
+    <Content Include="js\jquery.js" />
+    <Content Include="js\main.js" />
+    <Content Include="js\wow.js" />
+    <Content Include="login.aspx" />
+    <Content Include="managefiles.aspx" />
+    <Content Include="managemyfiles.aspx" />
+    <Content Include="managerequest.aspx" />
+    <Content Include="manageusers.aspx" />
+    <Content Include="register.aspx" />
+    <Content Include="SendFrd.aspx" />
+    <Content Include="tpahome.aspx" />
+    <Content Include="userpage.aspx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="adminhome.aspx.cs">
+      <DependentUpon>adminhome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="adminhome.aspx.designer.cs">
+      <DependentUpon>adminhome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="download.aspx.cs">
+      <DependentUpon>download.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="download.aspx.designer.cs">
+      <DependentUpon>download.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="filerequest.aspx.cs">
+      <DependentUpon>filerequest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="filerequest.aspx.designer.cs">
+      <DependentUpon>filerequest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="fileupload.aspx.cs">
+      <DependentUpon>fileupload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="fileupload.aspx.designer.cs">
+      <DependentUpon>fileupload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="forgotpassword.aspx.cs">
+      <DependentUpon>forgotpassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="forgotpassword.aspx.designer.cs">
+      <DependentUpon>forgotpassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="FrdDownload.aspx.cs">
+      <DependentUpon>FrdDownload.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="FrdDownload.aspx.designer.cs">
+      <DependentUpon>FrdDownload.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="index.aspx.cs">
+      <DependentUpon>index.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="index.aspx.designer.cs">
+      <DependentUpon>index.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="login.aspx.cs">
+      <DependentUpon>login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="login.aspx.designer.cs">
+      <DependentUpon>login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="managefiles.aspx.cs">
+      <DependentUpon>managefiles.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="managefiles.aspx.designer.cs">
+      <DependentUpon>managefiles.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="managemyfiles.aspx.cs">
+      <DependentUpon>managemyfiles.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="managemyfiles.aspx.designer.cs">
+      <DependentUpon>managemyfiles.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="managerequest.aspx.cs">
+      <DependentUpon>managerequest.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="managerequest.aspx.designer.cs">
+      <DependentUpon>managerequest.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="manageusers.aspx.cs">
+      <DependentUpon>manageusers.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="manageusers.aspx.designer.cs">
+      <DependentUpon>manageusers.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="register.aspx.cs">
+      <DependentUpon>register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="register.aspx.designer.cs">
+      <DependentUpon>register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SendFrd.aspx.cs">
+      <DependentUpon>SendFrd.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SendFrd.aspx.designer.cs">
+      <DependentUpon>SendFrd.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="tpahome.aspx.cs">
+      <DependentUpon>tpahome.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="tpahome.aspx.designer.cs">
+      <DependentUpon>tpahome.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="userpage.aspx.cs">
+      <DependentUpon>userpage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="userpage.aspx.designer.cs">
+      <DependentUpon>userpage.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ClassDiagram1.cd" />
+    <None Include="Eupload\07520907.pdf" />
+    <None Include="Eupload\Data\07520907.pdf" />
+    <None Include="fonts\raleway-bold.eot" />
+    <None Include="fonts\raleway-bold.ttf" />
+    <None Include="fonts\raleway-bold.woff" />
+    <None Include="fonts\raleway-regular.eot" />
+    <None Include="fonts\raleway-regular.ttf" />
+    <None Include="fonts\raleway-regular.woff" />
+    <None Include="fonts\raleway-semibold.eot" />
+    <None Include="fonts\raleway-semibold.ttf" />
+    <None Include="fonts\raleway-semibold.woff" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="image\" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>1545</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
